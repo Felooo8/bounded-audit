@@ -1,0 +1,8 @@
+include CONTRIBUTING.md
+include LICENSE
+include README.md
+include TRANSFORMATIONS.md
+recursive-include benchmarks *.md *.py *.tsv
+recursive-include docs *.json *.md
+recursive-include examples *.jsonl *.py
+recursive-include tests *.py
