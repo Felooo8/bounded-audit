@@ -1,5 +1,10 @@
 # Bounded Audit
 
+[![CI](https://github.com/Felooo8/bounded-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/Felooo8/bounded-audit/actions/workflows/ci.yml)
+
+Version 1.0.0 stabilizes the existing Python API and CLI. The core has no
+mandatory runtime dependencies. See [CHANGELOG.md](CHANGELOG.md) for changes.
+
 Bounded Audit studies composition sensitivity in claim-level audits with fixed
 inspection budgets. It asks whether the same underlying factual content can
 receive different audit outcomes solely because claims are split, merged,
@@ -12,7 +17,7 @@ production fact-checking system.
 
 ## Installation
 
-From the repository checkout:
+From the repository checkout (the package is not published on PyPI):
 
 ```bash
 python -m pip install .
@@ -95,6 +100,18 @@ PYTHONPATH=src python -m benchmarks.random_validation
 See [benchmarks/METHODOLOGY.md](benchmarks/METHODOLOGY.md) for the paired-seed
 estimator, variability, and analytical oracle. Detailed transformation
 contracts are in [TRANSFORMATIONS.md](TRANSFORMATIONS.md).
+
+## SoftwareX reproduction companion
+
+The separately packaged SoftwareX companion 1.0.0 contains pinned acquisition
+instructions, reference-only reproduction, cached NLI score replay and aggregate
+results for the Factcheck-Bench demonstrations. It does not redistribute the
+dataset text or evidence. The historical reproduction environment remains pinned
+to core 0.2.0; the core 1.0.0 release changes no library implementation.
+
+See [docs/reproduction.md](docs/reproduction.md) for scope and instructions,
+and [CITATION.cff](CITATION.cff) for software citation metadata. These controlled
+demonstrations use reference labels as the verifier, not a practical fact checker.
 
 ## Limitations and non-goals
 

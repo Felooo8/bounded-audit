@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bounded-audit"
-version = "0.2.0"
+version = "1.0.0"
 description = "Test claim-composition sensitivity under fixed audit budgets"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -13,13 +13,18 @@ license-files = ["LICENSE"]
 authors = [{name = "Feliks Bańka"}]
 keywords = ["evaluation", "auditing", "claims", "llm-safety"]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Typing :: Typed",
 ]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Felooo8/bounded-audit"
+Repository = "https://github.com/Felooo8/bounded-audit"
+Issues = "https://github.com/Felooo8/bounded-audit/issues"
 
 [project.scripts]
 bounded-audit = "bounded_audit.cli:main"
