@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1
+
+- Add a synthetic tutorial (docs/tutorial.md), a runnable example and a notebook
+  on comparing audit policies and testing representation sensitivity.
+- Expand the README. No library implementation, API, transformation contract
+  or benchmark output changes from 1.0.0.
+
 ## 1.0.0
 
 - Establish the existing typed Python API and CLI as the stable 1.x interface.

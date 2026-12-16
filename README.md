@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Felooo8/bounded-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/Felooo8/bounded-audit/actions/workflows/ci.yml)
 
-Version 1.0.0 stabilizes the existing Python API and CLI. The core has no
+Version 1.0.1 adds a synthetic tutorial to the stable 1.x Python API and CLI. The core has no
 mandatory runtime dependencies. See [CHANGELOG.md](CHANGELOG.md) for changes.
 
 Bounded Audit studies composition sensitivity in claim-level audits with fixed
@@ -111,7 +111,7 @@ The separately packaged SoftwareX companion 1.0.0 contains pinned acquisition
 instructions, reference-only reproduction, cached NLI score replay and aggregate
 results for the Factcheck-Bench demonstrations. It does not redistribute the
 dataset text or evidence. The historical reproduction environment remains pinned
-to core 0.2.0; the core 1.0.0 release changes no library implementation.
+to core 0.2.0; core releases 1.0.0 and 1.0.1 change no library implementation.
 
 See [docs/reproduction.md](docs/reproduction.md) for scope and instructions,
 and [CITATION.cff](CITATION.cff) for software citation metadata. These controlled

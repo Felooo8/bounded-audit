@@ -1,7 +1,7 @@
 # SoftwareX reproduction
 
-The separate `bounded-audit-softwarex-companion-1.0.0.zip` artifact accompanies
-this release. Its own README contains the installation and replay commands.
+The separate `bounded-audit-softwarex-companion-1.0.0.zip` artifact is attached
+to the [v1.0.0 release](https://github.com/Felooo8/bounded-audit/releases/tag/v1.0.0). Its own README contains the installation and replay commands.
 
 The companion contains software, configurations, aggregate study outputs and
 text-free NLI scores. It excludes third-party answer/evidence text, reference
@@ -10,7 +10,7 @@ The excluded tables can be regenerated locally after acquiring the pinned source
 under its applicable terms. MIT applies to the project software, not the dataset.
 
 The reproduction capsule preserves the exact core 0.2.0 source and wheel used for
-V1--V3. Core 1.0.0 has identical library implementation; versioning the current API
+V1--V3. Core 1.0.0 and 1.0.1 have identical library implementation; versioning the current API
 as stable does not rewrite the recorded experimental dependency.
 
 Reference mode replays the reference-verifier demonstration. Cached NLI mode

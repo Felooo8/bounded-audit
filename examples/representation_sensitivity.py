@@ -1,4 +1,4 @@
-"""Offline tutorial: compare audits and extend the public 1.0.0 API.
+"""Offline tutorial: compare audits and extend the public 1.x API.
 
 All records are invented. The verifier below handles a tiny key/value language,
 not natural-language fact checking. No datasets, models or credentials needed.
