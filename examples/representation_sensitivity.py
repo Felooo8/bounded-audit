@@ -19,8 +19,8 @@ from bounded_audit import (
     Merge,
     PositionShift,
     RandomPolicy,
-    SupportLabel,
     SupportedPadding,
+    SupportLabel,
     Transformation,
     VerificationResult,
     Verifier,
@@ -29,7 +29,7 @@ from bounded_audit import (
     stress_test,
 )
 
-S, R, I = SupportLabel.SUPPORTED, SupportLabel.REFUTED, SupportLabel.INSUFFICIENT
+S, R, I = SupportLabel.SUPPORTED, SupportLabel.REFUTED, SupportLabel.INSUFFICIENT  # noqa: E741
 
 
 def make_example(
@@ -263,7 +263,9 @@ def main() -> None:
     print("Single-run stress test:")
     for row in rows:
         if row.budget == 2:
-            print(f"{row.transformation:10s} {row.policy:10s} BPR={row.bad_pass_rate:.3f}")
+            print(
+                f"{row.transformation:10s} {row.policy:10s} BPR={row.bad_pass_rate:.3f}"
+            )
     observations, summaries = composition_test(
         examples=data,
         deterministic_policies={"length": LengthRanker()},
@@ -274,7 +276,9 @@ def main() -> None:
         verifier=verifier,
     )
     print(f"Core composition test: {len(observations)} runs, {len(summaries)} cells")
-    result = paired_diagnostics(data, GroupFirstPair(), RandomPolicy, list(range(50)), 2)
+    result = paired_diagnostics(
+        data, GroupFirstPair(), RandomPolicy, list(range(50)), 2
+    )
     print("Tutorial-side paired metrics:", result)
     print("Cancellation example:", cancellation_example())
     custom = CallableVerifier(verify_record)
