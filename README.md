@@ -56,6 +56,10 @@ when any selected claim is `refuted` or `insufficient`.
 `CallableVerifier` adapts a function with the same `(claim, example)` inputs to
 the verifier interface.
 
+## Tutorial
+
+The [step-by-step tutorial](docs/tutorial.md) and [notebook](examples/representation_sensitivity.ipynb) compare policies, controlled transformations and a custom evidence-based toy verifier. The standalone example runs with `python examples/representation_sensitivity.py`. These examples use invented records; they do not reproduce the Factcheck-Bench study.
+
 ## JSONL and CLI
 
 The strict dataset format is documented in [docs/jsonl.md](docs/jsonl.md). An
