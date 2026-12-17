@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bounded-audit"
-version = "1.0.2"
-description = "Test claim-composition sensitivity under fixed audit budgets"
+version = "1.0.3"
+description = "Test claim-representation sensitivity under fixed audit budgets"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"

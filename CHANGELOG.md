@@ -1,9 +1,13 @@
 # Changelog
 
-## Unreleased
+## 1.0.3
 
-- README only: version-independent wording, installation directly from GitHub
-  and consistent "representation sensitivity" terminology. No library changes.
+- Fix the notebook's release-wheel checksum, which did not match the published
+  1.0.2 wheel. The release wheel is now built reproducibly (SOURCE_DATE_EPOCH).
+- README: version-independent wording, installation directly from GitHub and
+  consistent "representation sensitivity" terminology.
+- No library implementation, API, transformation contract or benchmark output
+  changes from 1.0.2.
 
 ## 1.0.2
 

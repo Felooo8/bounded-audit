@@ -10,7 +10,7 @@ The excluded tables can be regenerated locally after acquiring the pinned source
 under its applicable terms. MIT applies to the project software, not the dataset.
 
 The reproduction capsule preserves the exact core 0.2.0 source and wheel used for
-V1--V3. Core 1.0.0 to 1.0.2 have identical library implementation; versioning the current API
+V1--V3. Core 1.0.0 to 1.0.3 have identical library implementation; versioning the current API
 as stable does not rewrite the recorded experimental dependency.
 
 Reference mode replays the reference-verifier demonstration. Cached NLI mode
