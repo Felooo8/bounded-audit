@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Rename the licence file to LICENSE.txt. No library implementation, API,
+  transformation contract or benchmark output changes from 1.0.1.
+
 ## 1.0.1
 
 - Add a synthetic tutorial (docs/tutorial.md), a runnable example and a notebook

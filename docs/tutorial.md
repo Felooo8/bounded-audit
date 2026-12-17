@@ -1,6 +1,6 @@
 # Compare audit policies and test representation sensitivity
 
-Bounded Audit 1.0.1 evaluates which claims are inspected when an audit has a
+Bounded Audit 1.0.2 evaluates which claims are inspected when an audit has a
 fixed number of checks. This tutorial uses four invented trial records and
 requires no dataset, language model, API key, GPU, or network access after
 installation.
@@ -24,8 +24,8 @@ python examples/representation_sensitivity.py
 ```
 
 To use only the released wheel, download it from the
-[v1.0.1 release](https://github.com/Felooo8/bounded-audit/releases/tag/v1.0.1)
-and run `python -m pip install --no-deps bounded_audit-1.0.1-py3-none-any.whl`.
+[v1.0.2 release](https://github.com/Felooo8/bounded-audit/releases/tag/v1.0.2)
+and run `python -m pip install --no-deps bounded_audit-1.0.2-py3-none-any.whl`.
 The Python example itself has no extra dependencies.
 
 ## 1. Compare ranking policies

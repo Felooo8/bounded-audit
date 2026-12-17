@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bounded-audit"
-version = "1.0.1"
+version = "1.0.2"
 description = "Test claim-composition sensitivity under fixed audit budgets"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
-license-files = ["LICENSE"]
+license-files = ["LICENSE.txt"]
 authors = [{name = "Feliks Bańka"}]
 keywords = ["evaluation", "auditing", "claims", "llm-safety"]
 classifiers = [
