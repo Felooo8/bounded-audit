@@ -2,10 +2,11 @@
 
 [![CI](https://github.com/Felooo8/bounded-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/Felooo8/bounded-audit/actions/workflows/ci.yml)
 
-Version 1.0.2 provides the stable 1.x Python API and CLI with a synthetic tutorial. The core has no
-mandatory runtime dependencies. See [CHANGELOG.md](CHANGELOG.md) for changes.
+Bounded Audit provides a stable Python API and CLI with a synthetic tutorial. The core has no
+mandatory runtime dependencies. See [CHANGELOG.md](CHANGELOG.md) for changes and
+[Releases](https://github.com/Felooo8/bounded-audit/releases) for tagged versions.
 
-Bounded Audit studies composition sensitivity in claim-level audits with fixed
+Bounded Audit studies representation sensitivity in claim-level audits with fixed
 inspection budgets. It asks whether the same underlying factual content can
 receive different audit outcomes solely because claims are split, merged,
 padded with supported content, or reordered.
@@ -17,7 +18,13 @@ production fact-checking system.
 
 ## Installation
 
-From the repository checkout (the package is not published on PyPI):
+The package is not published on PyPI. Install it directly from GitHub:
+
+```bash
+python -m pip install "git+https://github.com/Felooo8/bounded-audit"
+```
+
+or from a repository checkout:
 
 ```bash
 python -m pip install .
@@ -89,7 +96,7 @@ and supported scope. The core package does not require Inspect.
 
 ## Controlled benchmark
 
-The synthetic benchmark validates composition mechanics and implementation
+The synthetic benchmark validates transformation mechanics and implementation
 correctness. For 8 total claims, 1 unacceptable claim, and budget 2,
 RandomPolicy produced mean bad-pass rate `0.742500`; the exact probability is
 `0.750000`. Adding 8 supported padding claims produced `0.874500`, versus the
@@ -107,11 +114,14 @@ contracts are in [TRANSFORMATIONS.md](TRANSFORMATIONS.md).
 
 ## SoftwareX reproduction companion
 
-The separately packaged SoftwareX companion 1.0.0 contains pinned acquisition
+The separately packaged SoftwareX reproduction companion, attached as a ZIP
+archive to a [GitHub release](https://github.com/Felooo8/bounded-audit/releases),
+contains pinned acquisition
 instructions, reference-only reproduction, cached NLI score replay and aggregate
 results for the Factcheck-Bench demonstrations. It does not redistribute the
-dataset text or evidence. The historical reproduction environment remains pinned
-to core 0.2.0; core releases 1.0.0 to 1.0.2 change no library implementation.
+dataset text or evidence. The reproduction environment remains pinned to the
+core release used for the reported experiments; see
+[docs/reproduction.md](docs/reproduction.md) for the exact versions.
 
 See [docs/reproduction.md](docs/reproduction.md) for scope and instructions,
 and [CITATION.cff](CITATION.cff) for software citation metadata. These controlled

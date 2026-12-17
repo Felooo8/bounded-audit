@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- README only: version-independent wording, installation directly from GitHub
+  and consistent "representation sensitivity" terminology. No library changes.
+
 ## 1.0.2
 
 - Rename the licence file to LICENSE.txt. No library implementation, API,
